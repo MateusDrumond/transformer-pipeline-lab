@@ -1,0 +1,110 @@
+{
+  "sentiment_analysis": [
+    {
+      "input": "The workshop was clear, practical, and genuinely useful.",
+      "output": {
+        "label": "POSITIVE",
+        "score": 0.9997883439064026
+      }
+    },
+    {
+      "input": "The camera is excellent, but the battery is awful.",
+      "output": {
+        "label": "NEGATIVE",
+        "score": 0.9962025284767151
+      }
+    },
+    {
+      "input": "Great, another update that deleted all my settings.",
+      "output": {
+        "label": "NEGATIVE",
+        "score": 0.9903979301452637
+      }
+    }
+  ],
+  "zero_shot_classification": [
+    {
+      "input": {
+        "text": "The central bank raised interest rates again.",
+        "labels": [
+          "economics",
+          "sports",
+          "technology"
+        ]
+      },
+      "output": {
+        "sequence": "The central bank raised interest rates again.",
+        "labels": [
+          "economics",
+          "technology",
+          "sports"
+        ],
+        "scores": [
+          0.7444993257522583,
+          0.1357189416885376,
+          0.1197817325592041
+        ]
+      }
+    },
+    {
+      "input": {
+        "text": "Apple released a lighter laptop for students.",
+        "labels": [
+          "fruit",
+          "technology",
+          "education"
+        ]
+      },
+      "output": {
+        "sequence": "Apple released a lighter laptop for students.",
+        "labels": [
+          "technology",
+          "education",
+          "fruit"
+        ],
+        "scores": [
+          0.6684286594390869,
+          0.32628729939460754,
+          0.005284036509692669
+        ]
+      }
+    },
+    {
+      "input": {
+        "text": "The striker's new contract is worth $80 million.",
+        "labels": [
+          "sports",
+          "business",
+          "politics"
+        ]
+      },
+      "output": {
+        "sequence": "The striker's new contract is worth $80 million.",
+        "labels": [
+          "business",
+          "sports",
+          "politics"
+        ],
+        "scores": [
+          0.6552725434303284,
+          0.33570364117622375,
+          0.009023843333125114
+        ]
+      }
+    }
+  ],
+  "text_generation": [
+    {
+      "input": "The scientist opened the mysterious box and discovered",
+      "output": "The scientist opened the mysterious box and discovered that it contained a large, black box with a large, black hole.\n\n\"I'm not sure what it is, but it's a black hole,\" he said"
+    },
+    {
+      "input": "In the year 2050, the most important invention was",
+      "output": "In the year 2050, the most important invention was the invention of the transistor. The transistor was a transistor that was designed to be used in a wide range of applications. It was designed to be used in a wide range of"
+    },
+    {
+      "input": "The capital of Australia is",
+      "output": "The capital of Australia is the world's largest producer of coal, and the country's largest coal-fired power station.\n\nThe coal industry is also the world's largest producer of natural gas,"
+    }
+  ]
+}
